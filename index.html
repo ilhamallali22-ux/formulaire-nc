@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Déclaration de Non-Conformité</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+    <img src="logo.jpg" alt="Logo entreprise" class="logo">
+    <h1>Déclaration de Non-Conformité</h1>
+
+
+    <form id="ncForm">
+
+        <label>Date :</label>
+        <input type="date" id="date_nc" required>
+
+        <label>Responsable de la déclaration :</label>
+        <input type="text" id="responsable_declaration" required>
+
+        <label>Fonction :</label>
+        <input type="text" id="fonction" required>
+
+        <label>Zone :</label>
+        <select id="zone" required>
+            <option value="">-- Sélectionner --</option>
+            <option value="Conditionnement">Conditionnement</option>
+            <option value="Réception">Réception</option>
+            <option value="Expédition">Expédition</option>
+            <option value="Chambre frigorifique">Chambre frigorifique</option>
+            <option value="Couloir">Couloir</option>
+        </select>
+       
+        <label>Type de NC :</label>
+        <select id="type_nc" required>
+            <option value="">-- Sélectionner --</option>
+            <option value="Qualité">Qualité</option>
+            <option value="Hygiène">Hygiène</option>
+            <option value="Sécurité">Sécurité</option>
+            <option value="Réclamation client">Réclamation client</option>
+        </select>
+       
+        <label>Gravité :</label>
+        <select id="gravite" required>
+            <option value="">-- Sélectionner --</option>
+            <option value="Faible">Faible</option>
+            <option value="Moyenne">Moyenne</option>
+            <option value="Critique">Critique</option>
+        </select>
+
+        <label>Description de la NC :</label>
+        <textarea id="description" rows="4" required></textarea>
+
+        <label>Action corrective :</label>
+        <textarea id="action_corrective" rows="4" required></textarea>
+ 
+        <label>Responsable de la mise en œuvre de l’action corrective :</label>
+        <input type="text" id="responsable_action" required>
+
+        <label>Action préventive :</label>
+        <textarea id="action_preventive" rows="4" required></textarea>
+
+        <label>Décision :</label>
+        <select id="decision" required>
+            <option value="">-- Sélectionner --</option>
+            <option value="Cloturee">Non-conformité clôturée</option>
+            <option value="Non_cloturee">Non-conformité non clôturée</option>
+        </select>
+
+        <label>Photo 1 :</label>
+<input type="file" id="photo_nc_1" accept="image/*" capture>
+
+<label>Photo 2 :</label>
+<input type="file" id="photo_nc_2" accept="image/*" capture>
+
+<label>Photo 3 :</label>
+<input type="file" id="photo_nc_3" accept="image/*" capture>
+
+
+        <button type="submit">Soumettre la NC</button>
+
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+        
